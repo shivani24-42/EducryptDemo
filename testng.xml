@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Banner Test Suite">
+
+    <test name="Banner Test Cases">
+
+        <classes>
+            <class name="tests.BnnerTest"/>
+        </classes>
+
+    </test>
+
+</suite>
